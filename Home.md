@@ -9,4 +9,4 @@ The back end uses Django/Python to interface with the GitHub search API.
 Refer to the [readme](https://github.com/avikumar15/plagiarism-checker-server/blob/main/README.md) for instructions to set up.  
 Refer to the [GitHub Search API docs](https://docs.github.com/en/free-pro-team@latest/rest/reference/search) for documentation on the GitHub Search API.
 ### Contributing
-Before you start contributing, please read the [contributing guidelines](https://github.com/ElzaCS/plagiarism-checker-frontend/blob/master/CONTRIBUTING.md) and the [code of conduct](https://github.com/ElzaCS/plagiarism-checker-frontend/blob/master/CODE_OF_CONDUCT.md).  
+Before you start contributing, please read the [contributing guidelines](https://github.com/avikumar15/plagiarism-checker-server/blob/main/CONTRIBUTING.md) and the [code of conduct](https://github.com/avikumar15/plagiarism-checker-server/blob/main/CODE_OF_CONDUCT.md).
